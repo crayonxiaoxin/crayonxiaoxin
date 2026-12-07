@@ -1,7 +1,5 @@
-![crayonxiaoxin](assets/banner.svg)
-
 <p align="center">
-  <strong>Full-Stack Developer</strong> · 个人技术博客 <a href="https://rmb.ee">rmb.ee</a> · 不记录，一定会忘
+  <strong>Full-Stack Developer</strong> · 不记录，一定会忘
 </p>
 
 ---
@@ -16,15 +14,6 @@
 ![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnubash&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-### ✨ 代表项目
-
-| 项目 | 一句话 |
-| --- | --- |
-| [Linux-Cleaner](https://github.com/crayonxiaoxin/Linux-Cleaner) | 磁盘分析与安全清理 CLI（Go） |
-| [ImgTools](https://github.com/crayonxiaoxin/ImgTools) | 纯浏览器端图片处理：压缩与格式转换（JavaScript） |
-| [OpenCode-WP-Blog-Auto-Publisher-Skills](https://github.com/crayonxiaoxin/OpenCode-WP-Blog-Auto-Publisher-Skills) | OpenCode 解决技术问题后，自动写中文技术博客发到 WordPress（Shell） |
-| [opencode-go-usage](https://github.com/crayonxiaoxin/opencode-go-usage) | OpenCode TUI 侧边栏用量插件：滚动 / 每周 / 每月（TypeScript） |
 
 ### 📊 数据
 
