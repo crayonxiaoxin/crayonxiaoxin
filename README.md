@@ -15,13 +15,6 @@
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### 📊 数据
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=crayonxiaoxin&show_icons=true&bg_color=fffbf1&title_color=1a1712&text_color=1a1712&icon_color=ee2c24&border_color=1a1712" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=crayonxiaoxin&layout=compact&bg_color=fffbf1&title_color=1a1712&text_color=1a1712&border_color=1a1712" height="165" />
-</p>
-
 ### 🐍 贡献
 
 ![snake](https://raw.githubusercontent.com/crayonxiaoxin/crayonxiaoxin/output/github-contribution-grid-snake.svg)
